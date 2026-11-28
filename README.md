@@ -2,7 +2,7 @@
 <h3 align="center">Systems Designer / Engineer · Roblox Game Programmer · Technical Producer</h3>
 
 <p align="center">
-I design systems first, then build them. Game backends on Roblox, analysis pipelines in C++/Python, and the tooling that keeps teams shipping.
+I design systems first, then build them. Roblox systems and tooling, analysis pipelines in C++/Python, and the tooling that keeps teams shipping.
 <br/>Final-year MCA @ SSTM · Building toward AI/ML engineering.
 </p>
 
@@ -21,17 +21,16 @@ I design systems first, then build them. Game backends on Roblox, analysis pipel
 | Metric | Value |
 |---|---|
 | Commits authored (all repos) | **315+** |
-| Shipped / active Roblox codebases | **4** |
-| Biggest codebase I contribute to | **2,091 files · 311 commits in 33 days** (The Dealer) |
-| Luau / Lua files across game repos | **1,850+** |
 | C++ test corpus in CORTEX++ | **511 `.cpp` programs** |
 | Coding since | **2023** |
-| 🎮 Roblox visits | **`TODO_VISITS`** |
-| ⭐ Roblox favourites | **`TODO_FAVOURITES`** |
+| Most used languages | **Luau · Python** |
 
 <p align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=ShenoyScripts&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&theme=tokyonight" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ShenoyScripts&layout=compact&hide_border=true&theme=tokyonight" />
+</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Most_Used-Luau-00A2FF?style=for-the-badge&logo=roblox&logoColor=white" />
+  <img src="https://img.shields.io/badge/Most_Used-Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
 </p>
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=ShenoyScripts&hide_border=true&theme=tokyonight" />
@@ -40,14 +39,6 @@ I design systems first, then build them. Game backends on Roblox, analysis pipel
 ---
 
 ## 🔨 Building Now
-
-### 🎰 The Dealer — Roblox simulator · `private` · Nov 2026 →
-Scalable simulator with story tutorial, forge, gunsmith, empire upgrades.
-- **311 commits in 33 days**, 3-person team, 2,091 files
-- Two-phase custom Loader framework (no Knit)
-- ProfileStore + Replica for session-locked, dupe-proof data
-- Fusion UI with performance patches, Rojo + Wally + StyLua toolchain
-- My focus: Gunsmith system, station panels, stat bars, attachment UI
 
 ### 🧠 CORTEX++ — AI-powered C++ optimizer · [CortexV5](https://github.com/swaroopsshenoy/CortexV5)
 *Cognitive Optimization and Refactoring Tool for Efficient C++ Systems.* Solo MCA capstone.
@@ -58,26 +49,12 @@ Scalable simulator with story tutorial, forge, gunsmith, empire upgrades.
 - Stack: `Python` `libclang` `llvmlite` `scikit-learn` `spaCy` `CustomTkinter` `SQLite`
 - 5th full rebuild — MVP-first, feature-freeze discipline
 
-### 🐾 AnimalSurvivalFinal — Roblox survival game · Technical Producer
-- Lead the dev team; own pipeline and tech direction
-- CI with GitHub Actions on Rokit, Wally, Rojo
-- Focus: smooth animal movement (slope tilting, grounding)
-
-### ⚔️ Blood Fallen — Roblox race/class RPG · Systems Design
-- 4 races × 4 classes, 3 power tiers, levels 1–200, 20-chapter campaign
-- Designed stat, leveling, combat, inventory, quest dataflows
-- Damage model: `(Raw − Armor) × (1 − RaceResist) × (1 − Buffs)`
-- Log-scaled EXP curve, precomputed 1–200 lookup table
-- Wrote split GDDs for scripting and marketing teams
-
 ---
 
 ## ✅ What I've Built
 
 | Project | What | Proof |
 |---|---|---|
-| **Color Hide** (`crowd-game`) | Roblox hide-and-seek crowd game | **189 of 230 commits mine**, 420 Lua files, Sep 2023 – Jul 2024 |
-| **Mukbang Simulator** | Roblox simulator vertical slice: live HUD, rebirths, typed networking | 56 commits, Rojo + Wally + Fusion + ByteNet + ProfileStore |
 | **[RobloxSetup](https://github.com/swaroopsshenoy/RobloxSetup)** | Rojo project starter; auto-generates the Rojo tree with file watcher | Node + Rojo + Wally |
 | **[Mini_Project1](https://github.com/swaroopsshenoy/Mini_Project1)** | React + TypeScript web app | 37 TSX components |
 | **Travel Planner AI** | Next.js trip planner: live flights/hotels → ranked AI packages | Next.js, Prisma, OpenAI, Clerk |
@@ -89,8 +66,8 @@ Scalable simulator with story tutorial, forge, gunsmith, empire upgrades.
 
 **Languages** &nbsp;
 ![Luau](https://img.shields.io/badge/Luau-00A2FF?style=flat-square&logo=roblox&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white)
