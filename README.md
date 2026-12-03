@@ -46,31 +46,6 @@
   <img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=ShenoyScripts&hide_border=true&theme=tokyonight" alt="GitHub streak" />
 </p>
 
-
-
-<h2>Building now</h2>
-
-<table width="100%">
-<tr>
-<td width="58%" valign="top">
-<h3>🧠 CORTEX++ — AI-powered C++ optimizer</h3>
-<p><i>Cognitive Optimization and Refactoring Tool for Efficient C++ Systems.</i> Solo MCA capstone.</p>
-<ul>
-<li><b>16-stage pipeline:</b> preprocess → Clang AST → LLVM IR → features → complexity → ML risk → semantics → suggestions → confidence → benchmark → diff → NLP explanation</li>
-<li>Random Forest risk predictor on 12 structural features</li>
-<li>Parallel-safe batch analysis (multiprocessing + locked CSV writes)</li>
-<li>7-table SQLite schema in 3NF; datasets from The Stack, CommitPack, CodeNet</li>
-</ul>
-</td>
-<td width="42%" valign="top">
-<h3><a href="https://github.com/swaroopsshenoy/CortexV5">CortexV5</a></h3>
-<p><code>Python</code> <code>libclang</code> <code>llvmlite</code> <code>scikit-learn</code> <code>spaCy</code> <code>CustomTkinter</code> <code>SQLite</code></p>
-<p><sub>5th full rebuild · MVP-first, feature-freeze discipline</sub></p>
-<p><a href="https://github.com/swaroopsshenoy/CortexV5">Read the repository →</a></p>
-</td>
-</tr>
-</table>
-
 <h2>Selected work</h2>
 
 <table width="100%">
