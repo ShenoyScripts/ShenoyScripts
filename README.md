@@ -46,11 +46,7 @@
   <img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=ShenoyScripts&hide_border=true&theme=tokyonight" alt="GitHub streak" />
 </p>
 
-<h2>Contribution city</h2>
 
-<p align="center">
-  <img src="./profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="ShenoyScripts 3D contribution city" />
-</p>
 
 <h2>Building now</h2>
 
