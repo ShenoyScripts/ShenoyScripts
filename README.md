@@ -24,7 +24,7 @@
 <tr>
 <td width="33%" valign="top"><h3>Role fit</h3><p>System Engineer · Software Developer · AI/ML</p></td>
 <td width="33%" valign="top"><h3>Proof</h3><p>315+ commits · 16-stage C++ analysis pipeline (CORTEX++)</p></td>
-<td width="33%" valign="top"><h3>Momentum</h3><p>Coding since 2023 · CORTEX++ on its 5th rebuild</p></td>
+<td width="33%" valign="top"><h3>Momentum</h3><p>Coding since 2022 </p></td>
 </tr>
 </table>
 
