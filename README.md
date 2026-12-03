@@ -14,6 +14,14 @@ I design systems first, then build them. Roblox systems and tooling, analysis pi
 
 ---
 
+## 🏙️ Contribution City
+
+<p align="center">
+  <img src="./profile-3d-contrib/profile-night-rainbow.svg" alt="ShenoyScripts 3D contribution city" />
+</p>
+
+---
+
 ## 📊 The Numbers
 
 > Counted from git history across my accounts and org repos (Nov 2026).
