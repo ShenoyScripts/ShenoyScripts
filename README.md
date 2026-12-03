@@ -3,11 +3,11 @@
 <table width="100%">
 <tr>
 <td width="64%" valign="middle">
-<p><sub>RECRUITER SIGNAL BRIEF · shenoyscripts</sub></p>
-<h1>Hi, I'm Shenoy 👋</h1>
+<p><sub>shenoyscripts</sub></p>
+<h1>Hi, I'm Shenoy</h1>
 <h2>Systems Designer / Engineer · Roblox Game Programmer · Technical Producer</h2>
-<p>I design systems first, then build them. Roblox systems and tooling, analysis pipelines in C++/Python, and the tooling that keeps teams shipping.</p>
-<p><strong>● Final-year MCA @ SSTM · Building toward AI/ML engineering</strong></p>
+<p>I design a system on paper before I build it. Most of my work is Roblox gameplay systems, dev tooling for my team, and analysis pipelines in C++ and Python.</p>
+<p><strong>Final-year MCA student at SSTM, working toward AI/ML engineering.</strong></p>
 
 <p><a href="https://github.com/ShenoyScripts">GitHub</a> &nbsp;·&nbsp; <a href="https://x.com/Shenoy_Scripts">X</a></p>
 </td>
@@ -18,25 +18,15 @@
 </table>
 </div>
 
-<h2>What teams can evaluate quickly</h2>
+<h2>At a glance</h2>
 
-<table width="100%">
-<tr>
-<td width="33%" valign="top"><h3>Role fit</h3><p>System Engineer · Software Developer · AI/ML</p></td>
-<td width="33%" valign="top"><h3>Proof</h3><p>315+ commits · 16-stage C++ analysis pipeline (CORTEX++)</p></td>
-<td width="33%" valign="top"><h3>Momentum</h3><p>Coding since 2022 </p></td>
-</tr>
-</table>
-
-<h2>Proof at a glance</h2>
-
-<p><sub>Counted from git history across my accounts and org repos (Nov 2026).</sub></p>
+<p><sub>Counted from git history across my accounts and org repos, November 2026.</sub></p>
 
 <table width="100%">
 <tr>
 <td width="25%" align="center"><strong>315+</strong><br /><sub>Commits authored</sub></td>
 <td width="25%" align="center"><strong>511</strong><br /><sub>C++ test programs in CORTEX++</sub></td>
-<td width="25%" align="center"><strong>2023</strong><br /><sub>Coding since</sub></td>
+<td width="25%" align="center"><strong>2022</strong><br /><sub>Started coding</sub></td>
 <td width="25%" align="center"><strong>Luau · Python</strong><br /><sub>Most used</sub></td>
 </tr>
 </table>
@@ -51,27 +41,35 @@
 <table width="100%">
 <tr>
 <td width="50%" valign="top">
-<h3><a href="https://github.com/swaroopsshenoy/RobloxSetup">RobloxSetup</a></h3>
-<p>Rojo project starter; auto-generates the Rojo tree with file watcher.</p>
-<p><sub>Node · Rojo · Wally</sub></p>
+<h3>CORTEX++</h3>
+<p>A 16-stage C++ analysis pipeline, tested against 511 C++ programs. Now on its fifth version.</p>
+<p><sub>C++</sub></p>
 </td>
 <td width="50%" valign="top">
-<h3><a href="https://github.com/swaroopsshenoy/Mini_Project1">Mini_Project1</a></h3>
-<p>React + TypeScript web app.</p>
-<p><sub>37 TSX components</sub></p>
+<h3><a href="https://github.com/swaroopsshenoy/RobloxSetup">RobloxSetup</a></h3>
+<p>Starter for Rojo projects. Generates the Rojo tree and watches files for changes.</p>
+<p><sub>Node · Rojo · Wally</sub></p>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <h3>Travel Planner AI</h3>
-<p>Next.js trip planner: live flights/hotels → ranked AI packages.</p>
+<p>Next.js trip planner. Pulls live flight and hotel data, then uses AI to rank trip packages.</p>
 <p><sub>Next.js · Prisma · OpenAI · Clerk</sub></p>
 </td>
 <td width="50%" valign="top">
-<h3><a href="https://github.com/swaroopsshenoy/Semester_4">Semester_4</a> / <a href="https://github.com/swaroopsshenoy/Semester_5">Semester_5</a></h3>
-<p>Java desktop apps, web coursework.</p>
-<p><sub>Coursework archive</sub></p>
+<h3><a href="https://github.com/swaroopsshenoy/Mini_Project1">Mini_Project1</a></h3>
+<p>Web app in React and TypeScript, 37 TSX components.</p>
+<p><sub>React · TypeScript</sub></p>
 </td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/swaroopsshenoy/Semester_4">Semester_4</a> / <a href="https://github.com/swaroopsshenoy/Semester_5">Semester_5</a></h3>
+<p>Coursework: Java desktop apps and web projects.</p>
+<p><sub>Java · Web</sub></p>
+</td>
+<td width="50%" valign="top"></td>
 </tr>
 </table>
 
@@ -130,7 +128,7 @@
 </tr>
 </table>
 
-<h2>Consistency signal</h2>
+<h2>Contribution activity</h2>
 
 <p align="center">
 <picture>
@@ -143,27 +141,29 @@
 
 <table width="100%">
 <tr>
-<td width="25%" valign="top"><h3>System first</h3><p>Dataflow diagrams and formulas before code.</p></td>
-<td width="25%" valign="top"><h3>MVP, then freeze</h3><p>Ship the core; park the extras.</p></td>
-<td width="25%" valign="top"><h3>Tooling is product</h3><p>CI, Rojo trees, and loaders save every teammate hours.</p></td>
-<td width="25%" valign="top"><h3>Rebuild without ego</h3><p>CORTEX++ is on version 5.</p></td>
+<td width="25%" valign="top"><h3>Design first</h3><p>I draw the dataflow and write out the formulas before I write code.</p></td>
+<td width="25%" valign="top"><h3>Ship the MVP</h3><p>I ship the core first and park extra features for later.</p></td>
+<td width="25%" valign="top"><h3>Build team tooling</h3><p>CI, Rojo trees and loaders save every teammate hours.</p></td>
+<td width="25%" valign="top"><h3>Rebuild when needed</h3><p>I start over when a design stops working. CORTEX++ is on version 5.</p></td>
 </tr>
 </table>
 
-<h2>Experience & credentials</h2>
+<h2>Experience and credentials</h2>
 
 <table width="100%">
 <tr>
 <td width="50%" valign="top">
 <h3>.NET Developer Intern</h3>
-<p>Emvigo Technologies, Kochi · May–Jun 2024</p>
-<p><sub>ASP.NET Core / C# modules, debugging, code reviews</sub></p>
+<p>Emvigo Technologies, Kochi · May to June 2024</p>
+<p><sub>Worked on ASP.NET Core / C# modules, debugging and code reviews.</sub></p>
 </td>
 <td width="50%" valign="top">
 <ul>
-<li>Black Belt 2nd Dan — International Shotokan Karate</li>
-<li>NPTEL — Business Japanese & Business Manner</li>
-<li>IEDC Startup Summit · MSME Vendor Development Programme · ASAP Kerala AI & Digital Skills</li>
+<li>2nd Dan black belt, International Shotokan Karate</li>
+<li>NPTEL: Business Japanese and Business Manner</li>
+<li>IEDC Startup Summit</li>
+<li>MSME Vendor Development Programme</li>
+<li>ASAP Kerala AI and Digital Skills</li>
 </ul>
 </td>
 </tr>
@@ -173,7 +173,7 @@
 
 <table width="100%">
 <tr>
-<td width="62%" valign="middle"><h2>Let’s talk about the next build</h2><p>Open to System Engineer, Software Developer, and AI/ML roles.</p></td>
+<td width="62%" valign="middle"><h2>Open to work</h2><p>Looking for System Engineer, Software Developer, and AI/ML roles.</p></td>
 <td width="38%" valign="middle" align="right"><a href="https://github.com/ShenoyScripts">GitHub</a><br /><a href="https://x.com/Shenoy_Scripts">X</a></td>
 </tr>
 </table>
